@@ -6,7 +6,7 @@
 
 ## A little about me
 
-My internships in logistics and e-commerce got me curious about how teams use data in their day-to-day work. I’d like to go into IT consulting and help teams figure out why their numbers disagree, how to fix the problem, and who should look after the data.
+My internships got me curious about how teams use data in their day-to-day work. I’d like to go into IT consulting and help teams figure out why their numbers disagree, how to fix the problem, and who should look after the data.
 
 [![SQL](https://img.shields.io/badge/SQL-9D174D?style=flat-square)][data-rescue] ![Excel](https://img.shields.io/badge/Excel-BE185D?style=flat-square) ![Business Intelligence](https://img.shields.io/badge/Business%20Intelligence-A21CAF?style=flat-square)
 
