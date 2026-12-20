@@ -4,13 +4,9 @@
 
 <p align="center"><strong>Data Engineering &amp; Business Intelligence student</strong></p>
 
-## A little about me
-
-I'm very curious about how teams use data in their day-to-day work. I’d like to go into Data consulting and help teams figure out why their numbers disagree, how to fix the problem, and who should look after the data.
-
 [![SQL](https://img.shields.io/badge/SQL-9D174D?style=flat-square)][data-rescue] ![Excel](https://img.shields.io/badge/Excel-BE185D?style=flat-square) ![Business Intelligence](https://img.shields.io/badge/Business%20Intelligence-A21CAF?style=flat-square)
 
-## What I’m working on
+## What I’m currently working on
 
 **[Data Rescue][data-rescue]** is my customer data quality case study. I use SQL to compare sales and finance records, find duplicates and billing issues, and propose who should fix them. All the data was generated for the case study.
 
