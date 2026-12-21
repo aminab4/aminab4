@@ -2,26 +2,28 @@
 
 <h1 align="center">Hi, I’m Amina! 🌸</h1>
 
-<p align="center"><strong>Data Engineering &amp; Business Intelligence student</strong></p>
+<p align="center">Data Engineering &amp; Business Intelligence student</p>
 
-[![SQL](https://img.shields.io/badge/SQL-9D174D?style=flat-square)][data-rescue] ![Excel](https://img.shields.io/badge/Excel-BE185D?style=flat-square) ![Business Intelligence](https://img.shields.io/badge/Business%20Intelligence-A21CAF?style=flat-square)
+<p align="center">
+  Interested in data analytics, information systems and IT consulting.
+</p>
 
-## What I’m currently working on
+### Selected projects
 
-**[Data Rescue][data-rescue]** is my customer data quality case study. I use SQL to compare sales and finance records, find duplicates and billing issues, and propose who should fix them. All the data was generated for the case study.
+**[Data Rescue](https://github.com/aminab4/data-rescue)**  
+A SQL case study on customer data quality, duplicate records and billing discrepancies.
 
-```text
-╭─ ● ● ● ── Mokka's terminal ─────────────╮
-│  $ cat case-notes.txt                   │
-│                                         │
-│     /\_/\     Mokka, junior data sleuth │
-│    ( o.o )    Same name? Check the ID.  │
-│     > ^ <                               │
-│    /     \~                             │
-│   (_/ \_)                               │
-╰─────────────────────────────────────────╯
-```
+**[Écriture sans signes d’IA](https://github.com/aminab4/ecriture-sans-signes-ia)**  
+A French writing skill for Claude and Codex that helps cut unnecessary wording while preserving the writer’s voice.
 
-[Find me on LinkedIn](https://www.linkedin.com/in/amina-b-046331355)
+<br>
 
-[data-rescue]: https://github.com/aminab4/data-rescue
+<p align="center">
+  /ᐠ｡ꞈ｡ᐟ\
+  <br>
+  <sub>Mokka</sub>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/amina-b-046331355">LinkedIn</a>
+</p>
